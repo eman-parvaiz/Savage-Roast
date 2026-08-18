@@ -1,0 +1,86 @@
+* {
+  margin: 0; padding: 0; box-sizing: border-box;
+}
+
+body {
+  font-family: sans-serif;
+  background: #e1d3c8b1;
+  color: #3A2E2C;
+  padding: 20px 10px;
+}
+
+.container {
+  width: 100%;
+  max-width: 850px;
+  margin: 0 auto;
+  background: #FFF;
+  border-radius: 16px;
+  padding: 25px 20px;
+  border: 1px solid #E9DED4;
+}
+
+h1, h2 {
+  text-align: center;
+  color: #6B4C3B;
+  margin-bottom: 15px;
+}
+
+.btn-box, .joke-box {
+  text-align: center;
+  margin: 20px 20px;
+}
+
+button, input {
+  width: 100%;
+  padding: 12px 18px;
+  border: 1px solid #D8C6B4;
+  border-radius: 25px;
+  background: #FFF;
+  color: #6B4C3B;
+  font-size: 15px;
+  outline: none;
+}
+
+button {
+  cursor: pointer;
+  font-weight: bold;
+}
+
+#newJokeBtn, .fav-btn.saved {
+  background: #C9A66B;
+  color: #FFF;
+  border-color: #C9A66B;
+}
+
+.card, .fav-card {
+  border: 1px solid #E9DED4;
+  border-radius: 22px;
+  padding: 18px;
+  background: #FFFDFB;
+  margin-top: 12px;
+  text-align: left;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.card {
+  flex-direction: column;
+  text-align: center;
+}
+
+.hidden { display: none; }
+#statusMessage { color: #8A7A6D; font-style: italic; }
+
+input#searchInput {
+  margin-bottom: 15px;
+}
+
+.remove-fav {
+  width: auto;
+  border: none;
+  color: #C9A66B;
+  font-size: 20px;
+  padding: 0 5px;
+}

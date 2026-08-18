@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Savage Roasts</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>🔥 Savage Roasts</h1>
+    
+    <div class="btn-box">
+      <button id="newJokeBtn">Get Roast</button>
+    </div>
+
+    <div class="joke-box">
+      <p id="statusMessage">Click the button to start!</p>
+      
+      <div id="jokeCard" class="card hidden">
+        <p id="jokeSetup"></p>
+        <button id="favBtn" class="fav-btn">🤍 Save</button>
+      </div>
+    </div>
+
+    <hr>
+
+    <h2>⭐ Favorite Roasts</h2>
+    <input type="text" id="searchInput" placeholder="Search saved...">
+    
+    <div id="favoritesContainer" class="fav-grid"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
